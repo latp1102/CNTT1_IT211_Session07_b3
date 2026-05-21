@@ -1,0 +1,22 @@
+1. Input / Output
+Input
+Method giao dịch withdraw, transfer
+OTP được truyền qua tham số method
+Output
+Cho phép thực thi giao dịch nếu OTP hợp lệ
+Ném exception nếu:
+OTP null
+OTP rỗng
+2.Vì sao KHÔNG nên dùng Pointcut theo tên hàm
+Nhược điểm
+Coupling theo tên method-> đổi tên hàm là mất bảo mật.
+Không biểu đạt nghiệp vụ-> Tên hàm ≠ Ý nghĩa bảo mật.
+Không mở rộng tốt-> thêm transaction mới phải sửa Aspect.
+
+3.Lợi ích của Custom Annotation
+Annotation bảo mật
+Ưu điểm:
+Declarative Security
+Không phụ thuộc naming convention
+Dễ mở rộng
+Tự mô tả nghiệp vụ
