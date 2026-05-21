@@ -13,7 +13,4 @@ public class TransactionService {
     public String transfer(String toUser,double amount, String otp) {
         return "Giao dịch thành công";
     }
-    public String getBalance() {
-        return "Số dư: 100 VNĐ";
-    }
 }
